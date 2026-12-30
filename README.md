@@ -69,26 +69,26 @@ DISPONIVEL="Estágio e vagas remotas"
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/Sis.Biblioteca_ABC">Biblioteca ABC</a></h3>
+<p>Sistema de console para livros, alunos e empréstimos, com dados salvos em JSON.</p>
+<p><code>C#</code> <code>.NET</code> <code>JSON</code></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/Tp1Arthur/analise-inflacao-br">Análise de Inflação · IPCA</a></h3>
 <p>Inflação brasileira analisada em R, com dados brutos, dados processados e scripts separados.</p>
 <p><code>R</code> <code>RStudio</code> <code>Estatística</code></p>
 </td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tp1Arthur/simulador-fiis-excel">TP1 Invest</a></h3>
-<p>Simulador de aporte mensal em FIIs com perfis de risco, rendimento e dividendos.</p>
-<p><code>Excel</code> <code>Modelagem financeira</code></p>
-</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/dio-lab-bia-do-futuro">Bia · Assistente Financeira</a></h3>
+<p>Assistente com IA para organizar gastos e montar orçamento, criado em bootcamp da DIO.</p>
+<p><code>Python</code> <code>IA generativa</code></p>
+</td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Tp1Arthur/projeto_monbag_excel">MonBag App</a></h3>
 <p>Organização dos dados do Imposto de Renda, com validações e navegação entre abas.</p>
 <p><code>Excel</code> <code>Validação de dados</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Tp1Arthur/Projeto_Hotel_Paacas_Novos">Sistema de Gestão Hoteleira</a></h3>
-<p>Projeto em equipe: mais de 170 requisitos funcionais mapeados em 15 domínios.</p>
-<p><code>Requisitos</code> <code>Trabalho em equipe</code></p>
 </td>
 </tr>
 </table>
@@ -98,6 +98,18 @@ DISPONIVEL="Estágio e vagas remotas"
 <br/>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/simulador-fiis-excel">TP1 Invest</a></h3>
+<p>Simulador de aporte mensal em FIIs com perfis de risco, rendimento e dividendos.</p>
+<p><code>Excel</code> <code>Modelagem financeira</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/Projeto_Hotel_Paacas_Novos">Sistema de Gestão Hoteleira</a></h3>
+<p>Projeto em equipe: mais de 170 requisitos funcionais mapeados em 15 domínios.</p>
+<p><code>Requisitos</code> <code>Trabalho em equipe</code></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Tp1Arthur/analise-de-dados-cases">Cases de Análise de Dados</a></h3>
