@@ -1,232 +1,166 @@
-<div align="center"> <img src="./profile-banner.gif" width="100%" alt="Banner animado do perfil Arthur Ricardo com terminal verde e cobrinha comendo quadrados de contribuição"/>
+<div align="center">
+
+<img src="./profile-banner.gif" width="100%" alt="Banner animado do perfil Arthur Ricardo com terminal verde e cobrinha comendo quadrados de contribuição"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=860&height=45&lines=%24+whoami;Transformando+dados+em+decis%C3%B5es;ADS+%40+IFRO;Excel+%7C+SQL+%7C+Power+BI+%7C+C%23+%7C+Linux" alt="Terminal animation"/>
 
+<a href="https://www.linkedin.com/in/arthur-ricardo-silva"><img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=050805" alt="LinkedIn"/></a>
+<a href="mailto:arthur.r.silva@gmail.com"><img src="https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=050805" alt="Email"/></a>
+<a href="https://github.com/Tp1Arthur"><img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=050805" alt="GitHub"/></a>
 
-
-
-
-<a href="https://github.com/Tp1Arthur"><img src="https://img.shields.io/badge/GitHub-050805?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/arthur-ricardo-silva"><img src="https://img.shields.io/badge/LinkedIn-050805?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"/></a>
-<a href="mailto:arthur.r.silva@gmail.com"><img src="https://img.shields.io/badge/Email-050805?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"/></a>
-
-
-
-
-
-<img src="https://komarev.com/ghpvc/?username=Tp1Arthur&style=flat-square&color=00FF41&label=PROFILE+VIEWS" alt="Profile views"/>
-
-
-
-
-
-<code>dados → análise → decisão</code>
+<p>
+<a href="#sobre">Sobre</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#projetos">Projetos</a> ·
+<a href="#certificações">Certificações</a> ·
+<a href="#contato">Contato</a>
+</p>
 
 </div>
 
 ---
 
-## <a name="sobre"></a><code>01 / sobre_mim.sh</code>
+## Sobre
+
+Estudante de **Análise e Desenvolvimento de Sistemas no IFRO** (Rondônia), com foco em **Análise de Dados** e Business Intelligence. Transformo dados brutos em dashboards, consultas e planilhas estruturadas, usando **IA como acelerador** sem terceirizar o entendimento.
+
+```bash
+$ cat status.env
+FOCO="Análise de Dados · BI · Desenvolvimento"
+ESTUDANDO="Power BI · SQL · Python"
+OBJETIVO="Carreira internacional e remota"
+DISPONIVEL="Estágio e vagas remotas"
+```
+
+## Stack
 
 <div align="center">
 
-> **Analista de dados em formação, desenvolvedor por prática e orientado a resultados.**
+**Dados e BI**
+
+<img src="https://skillicons.dev/icons?i=mysql,r&theme=dark" alt="mysql,r"/>
+
+<img src="https://img.shields.io/badge/Excel-071407?style=for-the-badge" alt="Excel"/> <img src="https://img.shields.io/badge/Power_Query-071407?style=for-the-badge" alt="Power Query"/> <img src="https://img.shields.io/badge/Power_BI-071407?style=for-the-badge" alt="Power BI"/> <img src="https://img.shields.io/badge/SQL-071407?style=for-the-badge" alt="SQL"/>
+
+**Desenvolvimento**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,git,github,md&theme=dark" alt="cs,dotnet,git,github,md"/>
+
+**Sistemas e design**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,bash,figma&theme=dark" alt="linux,debian,bash,figma"/>
+
+**Aprendendo agora**
+
+<img src="https://skillicons.dev/icons?i=py,html,css,js&theme=dark" alt="py,html,css,js"/>
 
 </div>
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas no IFRO**, com foco em **Análise de Dados**, Business Intelligence e desenvolvimento de soluções práticas.
+| Ferramenta | Nível |
+|:--|:--|
+| Excel | Avançado |
+| C# / .NET | Intermediário |
+| Git / GitHub | Intermediário |
+| Power BI | Em evolução |
+| SQL | Básico |
 
-Transformo dados brutos em informação útil por meio de dashboards, consultas, planilhas estruturadas e automações. Uso a **IA como ferramenta de produtividade**, mantendo o entendimento técnico e o raciocínio analítico no centro de cada entrega.
+## Projetos
 
-Meu objetivo é atuar internacionalmente, em equipes remotas, conectando análise, tecnologia e comunicação para apoiar decisões melhores.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/analise-inflacao-br">Análise de Inflação · IPCA</a></h3>
+<p>Inflação brasileira analisada em R, com dados brutos, dados processados e scripts separados.</p>
+<p><code>R</code> <code>RStudio</code> <code>Estatística</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/simulador-fiis-excel">TP1 Invest</a></h3>
+<p>Simulador de aporte mensal em FIIs com perfis de risco, rendimento e dividendos.</p>
+<p><code>Excel</code> <code>Modelagem financeira</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/projeto_monbag_excel">MonBag App</a></h3>
+<p>Organização dos dados do Imposto de Renda, com validações e navegação entre abas.</p>
+<p><code>Excel</code> <code>Validação de dados</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/Projeto_Hotel_Paacas_Novos">Sistema de Gestão Hoteleira</a></h3>
+<p>Projeto em equipe: mais de 170 requisitos funcionais mapeados em 15 domínios.</p>
+<p><code>Requisitos</code> <code>Trabalho em equipe</code></p>
+</td>
+</tr>
+</table>
 
-```
-┌─────────────────────────────────────────────────────────┐
-│ $ cat perfil.txt                                        │
-├─────────────────────────────────────────────────────────┤
-│ FORMAÇÃO        ADS @ IFRO · Rondônia                   │
-│ FOCO            Análise de Dados                        │
-│                 Business Intelligence                   │
-│                 Desenvolvimento de Software            │
-│ OBJETIVO        Carreira internacional                  │
-│                 Trabalho remoto                         │
-│ DISPONIBILIDADE Remoto                                  │
-└─────────────────────────────────────────────────────────┘
-```
+<details>
+<summary><b>Ver mais projetos</b></summary>
+<br/>
 
-## <a name="stack"></a><code>02 / stack_de_dados --list</code>
-
-### Ferramentas principais
-
-<div align="center"> <img src="https://img.shields.io/badge/Excel-071407?style=for-the-badge&logo=microsoftexcel&logoColor=00FF41" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power_BI-071407?style=for-the-badge&logo=powerbi&logoColor=00FF41" alt="Power BI"/>
-<img src="https://img.shields.io/badge/SQL-071407?style=for-the-badge&logo=mysql&logoColor=00FF41" alt="SQL"/>
-<img src="https://img.shields.io/badge/R-071407?style=for-the-badge&logo=r&logoColor=00FF41" alt="R"/>
-<img src="https://img.shields.io/badge/C%23-071407?style=for-the-badge&logo=csharp&logoColor=00FF41" alt="C sharp"/>
-<img src="https://img.shields.io/badge/.NET-071407?style=for-the-badge&logo=dotnet&logoColor=00FF41" alt=".NET"/>
-<img src="https://img.shields.io/badge/Linux-071407?style=for-the-badge&logo=linux&logoColor=00FF41" alt="Linux"/>
-<img src="https://img.shields.io/badge/Git-071407?style=for-the-badge&logo=git&logoColor=00FF41" alt="Git"/> </div>
-
-### Nível atual
-
-```
-EXCEL        ████████████████████  avançado
-GIT/GITHUB   ████████████████░░░░  confiante
-C# / .NET    ██████████████░░░░░░  intermediário
-POWER BI     ████████████░░░░░░░░  em evolução
-SQL          ██████████░░░░░░░░░░  em evolução
-```
-
-## <a name="projetos"></a><code>03 / ls projetos/ --featured</code>
-
-### Projetos selecionados
-
-<details open>
-<summary><b>Dados, análise e modelagem</b></summary>   
-
-
-#### [Análise de Inflação — IPCA](https://github.com/Tp1Arthur/analise-inflacao-br)
-
-Análise da inflação brasileira em **R**, com separação entre dados brutos, dados processados e scripts. Projeto principal do portfólio em análise de dados.
-
-`R` `RStudio` `Estatística`
-
----
-
-#### [TP1 Invest](https://github.com/Tp1Arthur/simulador-fiis-excel)
-
-Simulador de investimento mensal em FIIs, com diferentes perfis de risco e cálculos de rendimento e dividendos desenvolvidos no Excel.
-
-`Excel` `Modelagem financeira`
-
----
-
-#### [MonBag App](https://github.com/Tp1Arthur/projeto_monbag_excel)
-
-Planilha para organização de dados da declaração de Imposto de Renda, com validações, navegação entre abas e foco em usabilidade.
-
-`Excel` `Validação de dados`
-
----
-
-#### [Cases de Análise de Dados](https://github.com/Tp1Arthur/analise-de-dados-cases)
-
-Coleção de estudos de caso para praticar análise de dados em diferentes contextos e manter uma rotina contínua de aprendizado.
-
-`Excel` `SQL` `Lógica de dados`
-
-</details> <details>
-<summary><b>IA, desenvolvimento e universidade</b></summary>   
-
-
-#### [GitHub Roadmap](https://github.com/Tp1Arthur/github-roadmap)
-
-Roadmap pessoal para organizar estudos, tecnologias e evolução no desenvolvimento de software.
-
-`GitHub` `Markdown`
-
----
-
-#### [Engenharia de Prompts com NotebookLM](https://github.com/Tp1Arthur/notebooklm-engenharia-de-prompts)
-
-Técnicas e experimentos de engenharia de prompts usando IA generativa como apoio para estudo e pesquisa.
-
-`IA` `Prompt Engineering`
-
----
-
-#### [Case Lanches Dubaum](https://github.com/Tp1Arthur/lanches-dubaum-case-study)
-
-Estudo de caso acadêmico sobre análise de negócio e dados, desenvolvido durante a graduação em ADS.
-
-`Análise de dados`
-
----
-
-#### [Sistema de Gestão Hoteleira](https://github.com/Tp1Arthur/Projeto_Hotel_Paacas_Novos)
-
-Levantamento de requisitos para um sistema de gestão hoteleira, com mais de 170 requisitos funcionais em 15 domínios.
-
-`Engenharia de Requisitos`
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/analise-de-dados-cases">Cases de Análise de Dados</a></h3>
+<p>Estudos de caso para praticar análise em diferentes contextos.</p>
+<p><code>Excel</code> <code>SQL</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/lanches-dubaum-case-study">Case Lanches Dubaum</a></h3>
+<p>Estudo de caso acadêmico de negócio e dados.</p>
+<p><code>Análise de dados</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/notebooklm-engenharia-de-prompts">Engenharia de Prompts</a></h3>
+<p>Técnicas e experimentos com NotebookLM para estudo e pesquisa.</p>
+<p><code>IA</code> <code>Prompts</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Tp1Arthur/github-roadmap">GitHub Roadmap</a></h3>
+<p>Plano de estudos e evolução em desenvolvimento de software.</p>
+<p><code>GitHub</code> <code>Markdown</code></p>
+</td>
+</tr>
+</table>
 
 </details>
 
 ## Certificações
 
-<div align="center"> <a href="https://verify.skilljar.com/c/5os7ccd92msk">
-<img src="https://img.shields.io/badge/AI_Fluency-Framework_%26_Foundations-071407?style=for-the-badge&logo=anthropic&logoColor=00FF41" alt="AI Fluency certificate"/>
-</a>
+<div align="center">
+
+<a href="https://verify.skilljar.com/c/5os7ccd92msk"><img src="https://img.shields.io/badge/AI_Fluency-Framework_%26_Foundations-071407?style=for-the-badge&logo=anthropic&logoColor=00FF41" alt="AI Fluency certificate"/></a>
 <img src="https://img.shields.io/badge/Excel-IA_%26_Claude-071407?style=for-the-badge&logo=microsoftexcel&logoColor=00FF41" alt="Excel certificate"/>
-
-
-
-
 
 <sub>DIO / Santander · Anthropic · 2026</sub>
 
 </div>
 
-## <a name="aprendizado"></a><code>04 / pipeline_de_aprendizado.log</code>
+## GitHub
 
-```
-[■■■■■■■■■■■■■■■■■■■■]  camada atual
-
-EXCEL        Tabelas dinâmicas · Power Query · PROCV/PROCX
-SQL          Consultas · joins · agregações
-POWER BI     Modelagem · DAX · dashboards
-ESTATÍSTICA  Fundamentos aplicados a dados
-
-[□□□□□□□□□□□□□□□]  próxima camada
-
-PYTHON       Python para análise de dados
-PANDAS       Manipulação e limpeza de dados
-INGLÊS       Fluência para atuação internacional
-IA APLICADA  Produtividade e automação em dados
-```
-
-## Princípios de trabalho
-
-> **Aprender fazendo. Documentar o processo. Evoluir em camadas.**
-
-- Priorizo projetos práticos em vez de teoria isolada.
-
-- Documento decisões e aprendizados no GitHub.
-
-- Uso IA para acelerar tarefas, sem terceirizar o entendimento.
-
-- Consolido uma ferramenta antes de adicionar a próxima.
-
-## <a name="estatisticas"></a><code>05 / github_stats --render</code>
-
+<div align="center">
 
 <img src="https://streak-stats.demolab.com?user=Tp1Arthur&theme=dark&hide_border=true&background=071407&ring=00FF41&fire=39FF14&currStreakLabel=00FF41" alt="GitHub streak"/>
 
-
-
-
-
 <img src="https://raw.githubusercontent.com/Tp1Arthur/Tp1Arthur/output/github-contribution-grid-snake-dark.svg" width="92%" alt="Cobrinha verde comendo os quadrados de contribuição do GitHub"/>
-
 
 <code>contribution_grid --eat-green-squares</code>
 
 </div>
 
-## <a name="contato"></a><code>06 / contato --show</code>
+## Contato
 
 <div align="center">
 
-**Aberto a oportunidades remotas em Análise de Dados, Business Intelligence e desenvolvimento.**
+**Tem uma vaga ou um projeto de dados? Vamos conversar.**
 
-<a href="https://www.linkedin.com/in/arthur-ricardo-silva"><img src="https://img.shields.io/badge/LinkedIn-050805?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"/></a>
-<a href="mailto:arthur.r.silva@gmail.com"><img src="https://img.shields.io/badge/Email-050805?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"/></a>
-
-
-
-
-
-<sub><code>status: disponível para novos desafios</code></sub>
+<a href="https://www.linkedin.com/in/arthur-ricardo-silva"><img src="https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=050805" alt="LinkedIn"/></a>
+<a href="mailto:arthur.r.silva@gmail.com"><img src="https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=050805" alt="Email"/></a>
+<a href="https://github.com/Tp1Arthur"><img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=050805" alt="GitHub"/></a>
 
 </div>
+
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:064006,35:0B240B,70:061006,100:000000" width="100%" alt="Footer"/>
 </div>
